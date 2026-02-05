@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Umar Ahsan - Professional Web Developer specializing in Full Stack Development with Node.js, Express.js, and MySQL.">
+    <title>Umar Ahsan | Professional Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Ambient Background -->
+    <div id="ambient-background"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Umar<span class="accent">.</span></a>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="bg-toggle" class="theme-btn" aria-label="Toggle Background">
+                    <i class="fas fa-image"></i>
+                </button>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="hero-title">Umar Ahsan</h1>
+                <h2 class="hero-subtitle">Professional Web Developer</h2>
+                <p class="hero-description">
+                    Building robust full-stack web applications with modern technologies.
+                    Specializing in Node.js, Express.js, and MySQL database integration.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre><code class="language-javascript">
+<span class="keyword">const</span> developer = {
+  name: <span class="string">'Umar Ahsan'</span>,
+  role: <span class="string">'Full Stack Dev'</span>,
+  skills: [
+    <span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JS'</span>,
+    <span class="string">'Node.js'</span>, <span class="string">'MySQL'</span>
+  ],
+  hardWorker: <span class="boolean">true</span>
+};
+                    </code></pre>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <span class="section-subtitle">Who I Am</span>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <div class="about-image-placeholder">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Building Digital Experiences</h3>
+                    <p>
+                        I am a passionate <strong>Professional Web Developer</strong> and currently a Class 7 student.
+                        Despite my age, I have dedicated myself to mastering web technologies and building real-world
+                        applications.
+                    </p>
+                    <p>
+                        My journey in programming started with curiosity and has grown into a professional skillset.
+                        I specialize in creating clean, efficient, and scalable web solutions using the latest
+                        standards.
+                        I have hands-on experience in building full-stack applications with proper authentication and
+                        database management.
+                    </p>
+
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>Class 7 Student</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div>
+                                <h4>Experience</h4>
+                                <p>Full Stack Development</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+                <span class="section-subtitle">Technologies I Use</span>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar" data-percentage="95%">
+                            <div class="skill-info">
+                                <span>HTML5</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="bar-bg">
+                                <div class="bar-fill html"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-percentage="90%">
+                            <div class="skill-info">
+                                <span>CSS3</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="bar-bg">
+                                <div class="bar-fill css"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-percentage="85%">
+                            <div class="skill-info">
+                                <span>JavaScript (ES6+)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bar-bg">
+                                <div class="bar-fill js"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category">
+                    <h3>Backend Development</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar" data-percentage="80%">
+                            <div class="skill-info">
+                                <span>Node.js</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="bar-bg">
+                                <div class="bar-fill node"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-percentage="75%">
+                            <div class="skill-info">
+                                <span>Express.js</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="bar-bg">
+                                <div class="bar-fill express"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-percentage="85%">
+                            <div class="skill-info">
+                                <span>MySQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bar-bg">
+                                <div class="bar-fill mysql"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <span class="section-subtitle">My Recent Work</span>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="*">All</button>
+                <button class="filter-btn" data-filter=".fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter=".backend">Backend</button>
+                <button class="filter-btn" data-filter=".js">JavaScript</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-item fullstack backend">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <!-- Using a gradient placeholder since actual screenshots aren't available -->
+                            <div class="placeholder-img gradient-1">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-github"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Student Management System</h3>
+                            <p>Complete system for managing student and teacher records with secure authentication using
+                                session management.</p>
+                            <ul class="project-tags">
+                                <li>Node.js</li>
+                                <li>Express</li>
+                                <li>MySQL</li>
+                                <li>Auth</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-item js backend">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img gradient-2">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-github"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Interactive Quiz App</h3>
+                            <p>Dynamic quiz interface with timer-based questions, result calculation, and backend
+                                question storage.</p>
+                            <ul class="project-tags">
+                                <li>JavaScript</li>
+                                <li>HTML/CSS</li>
+                                <li>Database</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <span class="section-subtitle">Let's Work Together</span>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+92 03008537736</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>umarahsangujjar@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" required placeholder=" ">
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year"></span> Umar Ahsan. All Rights Reserved.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
